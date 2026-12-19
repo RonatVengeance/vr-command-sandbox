@@ -1,0 +1,20 @@
+{
+  "name": "vr-command-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": { "dev": "next dev -p 3100", "build": "next build", "start": "next start -p 3100" },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "latest",
+    "react-dom": "latest",
+    "@fontsource/barlow": "latest",
+    "@fontsource/saira": "latest"
+  },
+  "devDependencies": {
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/postcss": "4.3.5",
+    "typescript": "latest",
+    "@types/react": "latest",
+    "@types/node": "latest"
+  }
+}

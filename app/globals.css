@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "@fontsource/barlow/400.css";
+@import "@fontsource/barlow/500.css";
+@import "@fontsource/barlow/600.css";
+@import "@fontsource/saira/500.css";
+@import "@fontsource/saira/600.css";
+@import "@fontsource/saira/700.css";
+
+/* Theme tokens copied from the live VR Command stylesheet */
+@theme {
+  --color-ground: #0e0e0f;
+  --color-rail: #141416;
+  --color-panel: #17181a;
+  --color-raised: #1c1d20;
+  --color-line: #26272b;
+  --color-line-strong: #34363b;
+  --color-ink: #f2f2f2;
+  --color-ink-2: #d5d7dc;
+  --color-muted: #c9cbd0;
+  --color-faint: #a3a6ad;
+  --color-brand: #b61f24;
+  --color-brand-hover: #a01b20;
+  --color-ok-bg: #183326;
+  --color-ok: #7fd6a8;
+  --color-warn-bg: #3a2f14;
+  --color-warn: #f2c66b;
+  --color-info-bg: #1d2c44;
+  --color-info: #8db8ff;
+  --color-bad-bg: #3d1a1c;
+  --color-bad: #ff9a9e;
+  --font-sans: "Barlow", system-ui, sans-serif;
+  --font-display: "Saira", "Industry", system-ui, sans-serif;
+}
+
+html { color-scheme: dark; }
+body {
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
