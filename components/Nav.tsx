@@ -16,13 +16,13 @@ export function Nav({ groups, user, role, signOut }: { groups: NavGroup[]; user:
   const all = groups.flat().map((i) => i.href).filter(active).sort((a, b) => b.length - a.length);
   const current = all[0];
   return (
-    <nav className="flex w-full print:hidden flex-col gap-1 border-b border-line bg-rail p-4 md:min-h-dvh md:w-60 md:flex-none md:border-r md:border-b-0" aria-label="Main">
+    <nav className="flex w-full print:hidden flex-col gap-1 border-b border-line bg-rail p-4 md:sticky md:top-0 md:h-dvh md:w-60 md:flex-none md:border-r md:border-b-0" aria-label="Main">
       <div className="flex items-center gap-2.5 px-2 pb-4">
         <Image src="/brand/vr-mark.png" alt="Vengeance Racing" width={1765} height={582} className="h-[22px] w-auto" priority />
         <span className="font-display text-[15px] font-bold tracking-[0.14em]">COMMAND</span>
         <span className="ml-auto rounded bg-warn-bg px-1.5 py-0.5 text-[10px] font-bold tracking-wider text-warn" title="Sandbox copy with sample data">SANDBOX</span>
       </div>
-      <div className="flex flex-col gap-3 md:gap-5">
+      <div className="nav-scroll flex flex-col gap-3 md:-mr-3 md:min-h-0 md:flex-1 md:gap-5 md:overflow-y-scroll md:pr-2">
         {groups.map((g, i) => (
           <div key={i} className="flex flex-col gap-1">
             <div className="flex flex-wrap gap-1 md:flex-col">
@@ -35,12 +35,12 @@ export function Nav({ groups, user, role, signOut }: { groups: NavGroup[]; user:
             </div>
           </div>
         ))}
+        <div className="hidden flex-col gap-1 px-3 pb-2 md:flex">
+          <span className="text-xs font-semibold tracking-wider text-faint">COMING IN LATER PHASES</span>
+          <span className="text-sm text-faint">Documents to sign</span>
+        </div>
       </div>
-      <div className="mt-4 hidden flex-col gap-1 px-3 md:flex">
-        <span className="text-xs font-semibold tracking-wider text-faint">COMING IN LATER PHASES</span>
-        <span className="text-sm text-faint">Documents to sign</span>
-      </div>
-      <div className="mt-auto hidden border-t border-line px-2 pt-4 md:block">
+      <div className="mt-2 hidden flex-none border-t border-line px-2 pt-4 md:block">
         <p className="text-sm font-semibold">{user}</p>
         <p className="text-xs text-faint">{role}</p>
         <div className="mt-2 flex gap-3 text-xs">
