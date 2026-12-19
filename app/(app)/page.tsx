@@ -3,6 +3,7 @@ import { currentUser } from "@/lib/auth";
 import { db } from "@/lib/db";
 import { money, fmtDate } from "@/lib/format";
 import { resetSandbox } from "../actions";
+import { WhoWeAre } from "@/components/WhoWeAre";
 
 export const metadata = { title: "Home" };
 
@@ -25,6 +26,7 @@ export default async function Home() {
             <p className="mt-2 text-sm text-ink-2">Last sync {fmtDate(qb.lastSync, { month: "short", day: "numeric" })}, {new Date(qb.lastSync).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}</p>
           </div>
         </section>
+        <WhoWeAre />
         <Panel title="What's here so far">
           <p className="text-ink-2">Customers and their cars, the shop board, the scheduling forecast, the sales board (with website leads and one-step conversion on deposit), and a read-only QuickBooks connection. The technician view, purchasing and the customer portal come next. These numbers will grow as those come in, all from real data.</p>
         </Panel>
